@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kisah Cinta Kita</title>
+  <meta name="description" content="Kisah cinta, kenangan dan perjalanan keluarga kecil kita." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="nav" aria-label="Navigasi utama">
+    <a class="brand" href="#top"><span>Kisah</span> Cinta Kita</a>
+    <button class="menu-btn" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <div class="nav-links">
+      <a href="#story">Kisah Kita</a>
+      <a href="#moments">Kenangan</a>
+      <a href="#letter">Warkah</a>
+    </div>
+  </nav>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">BUAT INSAN YANG SAYA SAYANG</p>
+        <h1>Untuk <em>Nur Ain.</em></h1>
+        <p class="intro">Terima kasih kerana hadir dalam hidup ini. Kisah kita, keluarga kecil kita, dan segala bahagia yang masih menanti.</p>
+        <a class="text-link" href="#story">Baca kisah kita <span>↓</span></a>
+        <button class="song-card" type="button" id="musicToggle" aria-label="Mainkan muzik latar" aria-pressed="false">
+          <span class="song-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M14 4v11.2a3.3 3.3 0 1 1-2-3.04V7.2l8-1.6v8.6a3.3 3.3 0 1 1-2-3.04V4.8L14 5.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="song-copy"><strong>Muzik latar</strong><small id="musicStatus">Tekan untuk bermain</small></span>
+          <span class="song-arrow" aria-hidden="true">♪</span>
+        </button>
+        <audio id="backgroundMusic" src="assets/lagu-kita.mp3" loop preload="auto"></audio>
+      </div>
+      <div class="hero-image-wrap">
+        <div class="sun" aria-hidden="true"></div>
+        <figure class="hero-image">
+          <img src="assets/ceremony.jpg" alt="Detik istimewa pasangan dalam busana tradisional" />
+        </figure>
+        <img class="rose-ornament" src="assets/rose-ornament.svg" alt="" aria-hidden="true" />
+        <div class="script-note">kita, selamanya</div>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-heading">
+        <p class="eyebrow">PERJALANAN KITA</p>
+        <h2>Macam-macam telah kita lalui,<br><em>bersama-sama.</em></h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <time>01</time>
+          <div>
+            <h3>Mengharungi cabaran</h3>
+            <p>Kita telah melalui macam-macam cabaran. Terima kasih kerana menerima diri saya seadanya, bersama segala kekurangan saya.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <time>02</time>
+          <div>
+            <h3>Anugerah terindah kita</h3>
+            <p>Kehadiran Nur Aulia Alisha menjadikan keluarga kecil kita semakin bermakna. Dialah cahaya mata yang sangat comel dan sumber bahagia kita.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <time>03</time>
+          <div>
+            <h3>Menanti satu lagi anugerah</h3>
+            <p>Kini kita menantikan seorang lagi anugerah terindah. Semoga perjalanan baru ini dipenuhi kasih sayang, harapan dan bahagia.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="moments" id="moments">
+      <div class="section-top">
+        <div>
+          <p class="eyebrow">KELUARGA KECIL KITA</p>
+          <h2>Detik bersama,<br><em>kenangan selamanya.</em></h2>
+        </div>
+        <div class="gallery-controls">
+          <button class="gallery-prev" aria-label="Foto sebelumnya">←</button>
+          <button class="gallery-next" aria-label="Foto seterusnya">→</button>
+        </div>
+      </div>
+      <div class="gallery" tabindex="0">
+        <figure class="photo photo-tall">
+          <img src="assets/our-moment.jpg" alt="Detik istimewa pasangan bersama" loading="lazy" decoding="async" />
+          <figcaption>Detik istimewa kita</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="assets/night-together.jpg" alt="Pasangan merakam kenangan bersama pada waktu malam" loading="lazy" decoding="async" />
+          <figcaption>Ke mana sahaja bersama</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="assets/family.jpg" alt="Keluarga kecil kita bersama-sama" loading="lazy" decoding="async" />
+          <figcaption>Keluarga kecil kita</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="letter" id="letter">
+      <div class="letter-card">
+        <p class="eyebrow">UNTUK NUR AIN SHAFIQAH</p>
+        <blockquote>“Saya sayang awak, Nur Ain Shafiqah, sebab hadir dalam hidup ini. Kita dah lalui macam-macam cabaran, dikurniakan cahaya mata yang sangat comel, Nur Aulia Alisha, dan sekarang menantikan seorang lagi anugerah terindah. Terima kasih untuk segala-galanya, terima diri saya dan kekurangan saya. Semoga kita lupakan yang buruk dan teruskan perjalanan ini dengan penuh bahagia serta kasih sayang.”</blockquote>
+        <p class="signature">Dengan penuh kasih sayang,<br>selalu</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#top"><span>Kisah</span> Cinta Kita</a>
+    <p>Dihasilkan dengan penuh kasih sayang untuk keluarga kecil kita.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
